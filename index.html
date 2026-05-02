@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+  <title>Ivy's Luxury Spa</title>
+  <meta name="description" content="Premium massages and top-notch sensual experiences in Nigeria and Ghana. Strictly by appointment." />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <!-- Favicon -->
+<link rel="icon" type="image/jpeg" href="https://i.ibb.co/RZqT3Ww/IMG-20260501-222133-518.jpg">
+<link rel="apple-touch-icon" sizes="180x180" href="https://i.ibb.co/RZqT3Ww/IMG-20260501-222133-518.jpg">
+<link rel="shortcut icon" type="image/jpeg" href="https://i.ibb.co/RZqT3Ww/IMG-20260501-222133-518.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/jpeg" href="https://i.ibb.co/your-direct-image-code.jpg">
+  <link rel="stylesheet" href="index.css" />
+    <script src="App.js"></script>
+ 
+</head>
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav id="navbar">
+    <a href="#home" class="nav-brand">
+      <span>Massage<span class="gold">_By_Ivy</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#home" data-page="home">Home</a>
+      <a href="#services" data-page="services">Services</a>
+      <a href="#booking" data-page="booking">Book</a>
+      <a href="#my-bookings" data-page="my-bookings">My Bookings</a>
+      <a href="#admin" data-page="admin">Admin</a>
+      <a href="#booking" class="btn-nav-book">Book Now</a>
+    </div>
+    <button id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div id="mobile-drawer">
+    <a href="#home" data-page="home">Home</a>
+    <a href="#services" data-page="services">Services</a>
+    <a href="#booking" data-page="booking">Book</a>
+    <a href="#my-bookings" data-page="my-bookings">My Bookings</a>
+    <a href="#admin" data-page="admin">Admin</a>
+    <a href="#booking" class="btn-drawer-book">Book Now</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ── HOME ── -->
+    <section id="page-home" class="page active">
+
+      <div id="hero">
+        <div id="hero-slides"></div>
+        <div id="hero-content">
+          <div class="slide-tag"><span class="line"></span><span id="hero-tag"></span></div>
+          <h1 id="hero-title"></h1>
+          <p id="hero-sub"></p>
+          <div id="hero-ctas"></div>
+        </div>
+        <div id="hero-left-bar"></div>
+        <div id="hero-dots"></div>
+        <div id="hero-counter"></div>
+        <div id="hero-scroll-hint"><div class="scroll-line"></div></div>
+      </div>
+
+      <div id="marquee-strip">
+        <div class="marquee-track">
+          <span class="marquee-item">
+            <i class="gold-dot">✦</i>Nuru Massage<i class="gold-dot">✦</i>Tantric Therapy<i class="gold-dot">✦</i>Hot Stone<i class="gold-dot">✦</i>Companionship<i class="gold-dot">✦</i>Reflexology<i class="gold-dot">✦</i>Private Snapchat
+          </span>
+          <span class="marquee-item" aria-hidden="true">
+            <i class="gold-dot">✦</i>Nuru Massage<i class="gold-dot">✦</i>Tantric Therapy<i class="gold-dot">✦</i>Hot Stone<i class="gold-dot">✦</i>Companionship<i class="gold-dot">✦</i>Reflexology<i class="gold-dot">✦</i>Private Snapchat
+          </span>
+        </div>
+      </div>
+
+      <section class="about-section">
+        <div class="container grid-2">
+          <div class="reveal-left">
+            <span class="eyebrow">About Ivy</span>
+            <h2> Sensual<br><em class="red">Touch &amp; Discretion</em></h2>
+            <p>Ivy is a premium pleasure specialist, serving clients across Nigeria and Ghana. With years of practice in therapeutic and sensory massages, as well as pleasure, she offers a rich menu of experiences — each delivered with professionalism, care, and complete privacy.</p>
+            <p>Every session is crafted to your specific needs. Whether you want deep relaxation, enough pleasure to make you lose your mind, sensory awakening, or intimate companionship, I bring all the heat, with expertise, and discretion to every encounter.</p>
+            <div class="stats-row">
+              <div class="stat"><div class="stat-n">500+</div><div class="stat-l">Happy Clients</div></div>
+              <div class="stat"><div class="stat-n">24/7</div><div class="stat-l">Availability</div></div>
+              <div class="stat"><div class="stat-n">100%</div><div class="stat-l">Discreet</div></div>
+            </div>
+            <a href="#services" class="link-arrow">Explore All Services <span>→</span></a>
+          </div>
+          <div class="reveal-right about-image-wrap">
+            <div class="about-image">
+              <img src="https://i.ibb.co/wrx08TL2/5967676772704783638-119.jpg" alt="Luxury massage therapy" loading="lazy" />
+              <div class="about-image-overlay"></div>
+            </div>
+            <div class="about-corner-red"></div>
+            <div class="about-corner-gold"></div>
+            <div class="about-badge">
+              <div class="badge-eyebrow">By Appointment</div>
+              <div class="badge-text">Nigeria &amp; Ghana</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services-teaser-section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="eyebrow">The Menu</span>
+            <h2>Signature Experiences</h2>
+            <div class="header-divider"></div>
+          </div>
+          <div class="teaser-grid" id="home-teaser-grid"></div>
+          <div class="text-center reveal">
+            <a href="#services" class="btn-outline-gold">Full Menu &amp; Pricing</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="eyebrow">A world</span>
+            <h2> unlike anything you have ever known</h2>
+          </div>
+          <div class="gallery-grid">
+            <div class="gallery-item reveal"><img src="https://i.ibb.co/0yYqhBwd/IMG-20260501-234911-126.jpg" alt="" loading="lazy" /><div class="gallery-label"></div></div>
+            <div class="gallery-item reveal"><img src="https://i.ibb.co/35vmc8gr/IMG-20260501-234909-473.jpg" alt="" loading="lazy" /><div class="gallery-label"></div></div>
+            <div class="gallery-item reveal"><img src="https://i.ibb.co/4Z80yVKr/IMG-20260501-234908-056.jpg" alt="" loading="lazy" /><div class="gallery-label"></div></div>
+            <div class="gallery-item reveal"><img src="https://i.ibb.co/HpXGGmrs/IMG-20260501-234907-131.jpg" alt="" loading="lazy" /><div class="gallery-label"></div></div>
+            <div class="gallery-item reveal"><img src="https://i.ibb.co/hJ5C3fkX/IMG-20260501-234905-726.jpg" alt="" loading="lazy" /><div class="gallery-label"></div></div>
+            <div class="gallery-item reveal"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkWhd6iZz_XTVfEPZ2KWzHS-daIFSOV-F2RhPdM_W3M2idx6F0rKVypUc9&s=10" alt="Sensory Journey" loading="lazy" /><div class="gallery-label"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="how-section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="eyebrow">The Process</span>
+            <h2>How It Works</h2>
+          </div>
+          <div class="steps-grid">
+            <div class="step reveal">
+              <div class="step-num">01</div>
+              <div class="step-divider"></div>
+              <h3>Choose Your Experience</h3>
+              <p>Browse the full service menu and select what speaks to you.</p>
+            </div>
+            <div class="step reveal" style="transition-delay:0.15s">
+              <div class="step-num">02</div>
+              <div class="step-divider"></div>
+              <h3>Book &amp; Pay Securely</h3>
+              <p>Fill in your details, select your time, and pay safely via Flutterwave.</p>
+            </div>
+            <div class="step reveal" style="transition-delay:0.3s">
+              <div class="step-num">03</div>
+              <div class="step-divider"></div>
+              <h3>Enjoy in Privacy</h3>
+              <p>I arrive prepared. You're in my hands, and you will be begging for seconds.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section reveal-left">
+        <div class="cta-bg" style="background-image:url('https://i.ibb.co/twBNjVVz/IMG-20260501-231803-354.jpg')"></div>
+        <div class="cta-overlay"></div>
+        <div class="cta-content">
+          <div class="cta-line"></div>
+          <p class="cta-heading">Ready to step into <em class="shimmer-text">my world?</em></p>
+          <p class="cta-sub">Available Monday – Sunday, 24/7. Nigeria &amp; Ghana.</p>
+          <div class="cta-btns">
+            <a href="#booking" class="btn-red">Book Now</a>
+            <a href="#services" class="btn-outline-gold">View Prices</a>
+          </div>
+        </div>
+      </section>
+
+    </section>
+
+    <!-- ── SERVICES ── -->
+    <section id="page-services" class="page">
+      <div class="services-hero">
+        <div class="services-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1600&q=80&fit=crop')"></div>
+        <div class="services-hero-overlay"></div>
+        <div class="services-hero-left-bar"></div>
+        <div class="services-hero-text">
+          <span class="eyebrow">Menu</span>
+          <h1>Services &amp; Pricing</h1>
+        </div>
+      </div>
+      <div class="controls-bar">
+        <div class="cat-filters" id="cat-filters">
+          <button class="cat-btn active" data-cat="all">All Services</button>
+          <button class="cat-btn" data-cat="massage">Massage</button>
+          <button class="cat-btn" data-cat="specialty">Specialty</button>
+          <button class="cat-btn" data-cat="companionship">Companionship</button>
+          <button class="cat-btn" data-cat="digital">Digital</button>
+        </div>
+        <div class="currency-switcher">
+          <span class="currency-label">Currency:</span>
+          <button class="cur-btn active" data-cur="USD">USD</button>
+          <button class="cur-btn" data-cur="NGN">NGN</button>
+          <button class="cur-btn" data-cur="GHS">GHS</button>
+        </div>
+      </div>
+      <div class="container py-section">
+        <div id="services-grid" class="services-grid"></div>
+        <div class="happy-note" id="happy-note"></div>
+      </div>
+    </section>
+
+    <!-- ── BOOKING ── -->
+    <section id="page-booking" class="page">
+      <div class="container py-section-top">
+        <div class="section-header">
+          <span class="eyebrow">Book</span>
+          <h1>Reserve Your Session</h1>
+          <p class="section-sub">Strictly private. Handled with complete discretion.</p>
+        </div>
+        <div class="booking-wrap" id="booking-wrap">
+          <form id="booking-form" class="booking-form" novalidate>
+            <div class="form-group">
+              <label for="b-service">Select Service</label>
+              <select id="b-service" required><option value="">-- Choose a service --</option></select>
+            </div>
+            <div class="form-group hidden" id="b-duration-wrap">
+              <label for="b-duration">Duration (hours)</label>
+              <select id="b-duration">
+                <option value="1">1 hour</option>
+                <option value="2">2 hours</option>
+                <option value="3">3 hours</option>
+                <option value="4">4 hours</option>
+              </select>
+            </div>
+            <div class="form-group hidden" id="b-addon-wrap">
+              <label class="checkbox-label">
+                <input type="checkbox" id="b-addon" />
+                <span>Add Happy Ending (+<span id="b-addon-price"></span>)</span>
+              </label>
+            </div>
+            <div class="form-group">
+              <label for="b-name">Full Name</label>
+              <input type="text" id="b-name" placeholder="Your full name" required autocomplete="off" />
+            </div>
+            <div class="form-group">
+              <label for="b-email">Email Address</label>
+              <input type="email" id="b-email" placeholder="your@email.com" required autocomplete="off" />
+            </div>
+            <div class="form-group">
+              <label for="b-phone">Phone / WhatsApp</label>
+              <input type="tel" id="b-phone" placeholder="+234..." autocomplete="off" />
+            </div>
+            <div class="form-group">
+              <label for="b-date">Appointment Date &amp; Time</label>
+              <input type="datetime-local" id="b-date" required />
+            </div>
+            <div class="form-group">
+              <label>Payment Currency</label>
+              <div class="radio-group" id="b-currency-group">
+                <label class="radio-label"><input type="radio" name="b-cur" value="USD" checked /> USD</label>
+                <label class="radio-label"><input type="radio" name="b-cur" value="NGN" /> NGN</label>
+                <label class="radio-label"><input type="radio" name="b-cur" value="GHS" /> GHS</label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="b-notes">Special Requests</label>
+              <textarea id="b-notes" rows="3" placeholder="Any preferences or special instructions..."></textarea>
+            </div>
+            <div class="price-summary" id="b-price-summary" style="display:none">
+              <div class="price-row"><span>Service</span><span id="ps-service-price"></span></div>
+              <div class="price-row hidden" id="ps-addon-row"><span>Happy Ending Add-on</span><span id="ps-addon-price"></span></div>
+              <div class="price-row total"><span>Total</span><span id="ps-total"></span></div>
+            </div>
+            <div class="form-error" id="b-error" style="display:none"></div>
+            <button type="submit" class="btn-red btn-full" id="b-submit">
+              <span id="b-submit-text">Proceed to Payment</span>
+            </button>
+          </form>
+        </div>
+        <div id="booking-success" style="display:none" class="success-card">
+          <div class="success-icon">✓</div>
+          <h2>Booking Confirmed!</h2>
+          <p id="success-msg"></p>
+          <div class="success-actions">
+            <button id="download-ics" class="btn-outline-gold">Add to Calendar</button>
+            <a href="#my-bookings" class="btn-red">View My Bookings</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── MY BOOKINGS ── -->
+    <section id="page-my-bookings" class="page">
+      <div class="container py-section-top">
+        <div class="section-header">
+          <span class="eyebrow">My Account</span>
+          <h1>My Bookings</h1>
+          <p class="section-sub">Enter your email to see bookings made from this browser.</p>
+        </div>
+        <div class="lookup-form-wrap">
+          <form id="lookup-form" class="lookup-form">
+            <input type="email" id="lookup-email" placeholder="your@email.com" required autocomplete="off" />
+            <button type="submit" class="btn-red">Look Up</button>
+          </form>
+          <div id="lookup-results"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ADMIN ── -->
+    <section id="page-admin" class="page">
+      <div id="admin-gate" class="container py-section-top">
+        <div class="gate-wrap">
+          <div class="section-header">
+            <span class="eyebrow">Admin</span>
+            <h1>Dashboard</h1>
+          </div>
+          <form id="admin-gate-form" class="gate-form">
+            <div class="form-group">
+              <label for="admin-pw">Admin Password</label>
+              <input type="password" id="admin-pw" placeholder="Enter password" autocomplete="new-password" />
+            </div>
+            <div class="form-error" id="gate-error" style="display:none">Incorrect password.</div>
+            <button type="submit" class="btn-red btn-full">Unlock Dashboard</button>
+          </form>
+        </div>
+      </div>
+      <div id="admin-dashboard" style="display:none" class="container py-section-top">
+        <div class="admin-header">
+          <div>
+            <span class="eyebrow">Admin</span>
+            <h1>Booking Dashboard</h1>
+          </div>
+          <div class="admin-actions">
+            <button id="export-csv" class="btn-outline-gold btn-sm">Export CSV</button>
+            <button id="admin-logout" class="btn-ghost btn-sm">Logout</button>
+          </div>
+        </div>
+        
+        </div>
+        <div class="stats-cards">
+          <div class="stat-card"><div class="stat-card-n" id="stat-total">0</div><div class="stat-card-l">Total Bookings</div></div>
+          <div class="stat-card"><div class="stat-card-n" id="stat-pending">0</div><div class="stat-card-l">Pending</div></div>
+          <div class="stat-card"><div class="stat-card-n" id="stat-confirmed">0</div><div class="stat-card-l">Confirmed</div></div>
+          <div class="stat-card gold"><div class="stat-card-n" id="stat-revenue">$0</div><div class="stat-card-l">Total Revenue (USD)</div></div>
+        </div>
+        <div class="table-wrap">
+          <table id="admin-table">
+            <thead>
+              <tr><th>#</th><th>Client</th><th>Service</th><th>Date</th><th>Total</th><th>Status</th><th>Action</th></tr>
+            </thead>
+            <tbody id="admin-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">Massage<span class="gold">_By_Ivy</span></div>
+        <p>Premium experiences in Nigeria &amp; Ghana — strictly by appointment.</p>
+      </div>
+      <div class="footer-nav">
+        <div class="footer-nav-title">Navigation</div>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#booking">Book</a>
+        <a href="#my-bookings">My Bookings</a>
+      </div>
+      <div class="footer-contact">
+        <div class="footer-nav-title">Contact</div>
+<a href="https://x.com/bigivy23?s=21" target="_blank" rel="noopener" class="footer-wa">
+  <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+  </svg>
+   
+</a>
+      </div>
+    </div>
+    <div class="footer-copy">&copy; <span id="footer-year"></span> Massage By Ivy. All rights reserved.</div>
+  </footer>
+
+<a href="https://x.com/bigivy23?s=21" target="_blank" rel="noopener" id="wa-fab" aria-label="Twitter / X" style="background-color: white !important; color: black !important; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; width: 56px; height: 56px; box-shadow: 0 2px 10px rgba(0,0,0,0.2); text-decoration: none;">
+  <svg viewBox="0 0 24 24" fill="black" width="28" height="28">
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+  </svg>
+</a>
+
+
+
+  <script src="App.js"></script>
+</body>
+</html>
